@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Modern Tetris</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-wrapper">
+        <header>
+            <h1>TETRIS</h1>
+        </header>
+        
+        <main class="game-container">
+            <div class="board-wrapper">
+                <canvas id="tetris" width="300" height="600"></canvas>
+                
+                <div id="overlay" class="overlay active">
+                    <h2 id="overlay-title">TETRIS</h2>
+                    <p id="overlay-desc">Use Arrow Keys to move.<br>Up to Rotate. Space to Drop.</p>
+                    <button id="start-btn" class="btn primary">Start Game</button>
+                </div>
+            </div>
+
+            <aside class="sidebar">
+                <div class="panel preview-panel">
+                    <h3>NEXT</h3>
+                    <canvas id="next-piece" width="120" height="120"></canvas>
+                </div>
+                
+                <div class="panel stats-panel">
+                    <div class="stat-box">
+                        <span>SCORE</span>
+                        <div id="score" class="value">0</div>
+                    </div>
+                    <div class="stat-box">
+                        <span>LEVEL</span>
+                        <div id="level" class="value">1</div>
+                    </div>
+                    <div class="stat-box">
+                        <span>LINES</span>
+                        <div id="lines" class="value">0</div>
+                    </div>
+                </div>
+
+                <div class="panel actions-panel">
+                    <button id="pause-btn" class="btn" disabled>Pause</button>
+                    <button id="restart-btn" class="btn danger" disabled>Restart</button>
+                </div>
+            </aside>
+        </main>
+
+        <div class="mobile-controls">
+            <button id="btn-left">←</button>
+            <div class="center-controls">
+                <button id="btn-rotate">↻</button>
+                <button id="btn-drop">⤓</button>
+            </div>
+            <button id="btn-right">→</button>
+            <button id="btn-down" style="grid-column: 1 / -1; margin-top: 10px;">↓ Soft Drop</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
